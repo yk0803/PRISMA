@@ -1,39 +1,26 @@
-# PRISMA
-Perceptually Robust Iterative Similarity Momentum Attack
+# PRISMA: Perceptually Robust Iterative Similarity Momentum Attack
 
-Abstract: The widespread sharing of facial images on social media platforms has enabled unauthorized facial recognition (FR) systems to systematically track and profile individuals without their consent. We introduce PRISMA (Perceptually Robust Iterative Similarity Momentum Attack), whose artificial intelligence contribution is a novel two-stage adversarial attack framework that combines momentum-based optimization with perceptual constraints. The first stage computes robust target features across multiple classes, while the second stage uses these features along with momentum-based optimization to generate visually imperceptible perturbations. The engineering application of PRISMA is privacy protection against unauthorized FR systems. Our empirical evaluation reveals a critical vulnerability in existing protection methods: they can be circumvented through reverse attacks that achieve recognition rates up to 74.64\%. In contrast, PRISMA significantly outperforms state-of-the-art methods by reducing FR accuracy to below 26.28\% while maintaining high perceptual quality (PSNR-HVS-M of 35.82 dB). Our method demonstrates strong transferability across different model architectures and commercial APIs, which makes it a practical solution for protecting users' privacy.
+Code, data split and experiment scripts for the revised version of the paper "Perceptually Robust Iterative Similarity Momentum Attack" (Engineering Applications of Artificial Intelligence, manuscript EAAI-24-14283).
 
-# MTF Dataset
-We have used the MTF data set which contains 5246 images with a distinct distribution of celebrities' image faces that emerged across different labels.
+PRISMA protects face images against face recognition (FR) models trained on them. Stage 1 trains a surrogate classifier on the images to be protected and, for each identity, takes as target the mean pooled feature of the classes the surrogate most often confuses with it. Stage 2 moves every image of the identity toward that target with a momentum-based iterative gradient method and stops each image when its PSNR-HVS-M against the original would fall below a threshold (37.5 dB in the paper).
 
-Get the Dataset
-The MTF data set can be accessed through the following link
+## Repository layout
 
-https://sobigdata.d4science.org/catalogue-sobigdata?path=/dataset/multi-task_faces_mtf_dataset
+- `prisma_rerun/`: PRISMA (Stage 1 target computation and Stage 2 protection in `protect.py`), victim training and evaluation, the baselines, and the scripts of every experiment in the paper (main comparison, seeds, embedding-based recognizers, minors, leakage, reverse attacks, compression, adversarial training, perceptual quality, thresholds, ablation, runtime, parameters).
+- `prisma_rerun/lowkey_env/`: environment used to run the official LowKey attack code (grid sampling with `align_corners=True`, the convention of LowKey's alignment transform). LowKey's code itself is not included; it is available as supplementary material at https://openreview.net/forum?id=hJmtwocEqzc.
+- `fawkes_package/`: the Fawkes 1.0.3 package as run for the baselines. Its feature-extractor weights (`model/*.h5`) are downloaded by Fawkes and are not included.
+- `splits/`: the exact split (`train_files.txt`, `val_files.txt`, `probes_files.txt`), the list of the 53 minors (`minors.txt`), file counts (`counts.json`), SHA-256 hashes of every original image, and the probes that are byte-identical to a training or validation image (`duplicated_probes.txt`).
+- `env/`: software and hardware of the runs (Python 3.14, PyTorch 2.11.0, torchvision 0.26.0, CUDA 12.8; Fawkes under TensorFlow 2.9.3).
+- `COMMANDS.txt`: the exact arguments of every run, as recorded by the runs themselves.
+- `submitted_version/`: the notebooks of the originally submitted version, kept for reference. The revised paper uses the code above.
 
-# Minors Dataset
-Along with that we have also compiled a dataset of under-age public figures to add more images to the MTF dataset.
+## Data
 
-Get the Dataset
-The minors dataset can be accessed through the following link
+- MTF dataset (5,246 images of 240 identities): https://sobigdata.d4science.org/catalogue-sobigdata?path=/dataset/multi-task_faces_mtf_dataset
+- Minors' images (417 images of 53 underage public figures): https://drive.google.com/drive/folders/1FaUx_nDxKmz_baxsC5C7pTT8_w2sGNI0?usp=sharing
 
-https://drive.google.com/drive/folders/1FaUx_nDxKmz_baxsC5C7pTT8_w2sGNI0?usp=sharing
+Together they give 3,973 training, 385 validation and 1,305 probe images of 293 identities, as listed in `splits/`.
 
-# To Execute the code please follow these steps
+## Running
 
-# 1. Install the Required packages and libraries
-      Provided in the Requirements.txt file
-# 2. Stage 1: Train a Face Reconition model and Compute Target Features (use FR_Train.ipynb & Compute_Targets.ipynb)
-      After you have downloaded the datasets and the models, and have installed the required libraries & packages,
-      2.1. Open the ipynb file named FR_Train.ipynb to train the initially required model
-      2.1.1 Change the required paths
-      2.1.2. Run the code
-      2.2. Compute Target Features
-      2.2.1. Change the paths
-      2.2.2. Run the code
-# 3. Stage 2: To protect the images (Use PRISMA.ipynb)
-      After you have trained the model and computed the target features, we now protect the images
-      1. Open the ipynb file named PRISMA.ipynb to protect the images
-      2. Change the required paths
-      3. Set the parameters, we have already included the recommended parameter values
-      4. Run the code to generate and save protected images
+Scripts use absolute paths of the machine they were run on (`/home/younas/PRISMA/...`); set the data and output paths at the top of each script before running. The arguments of every run in the paper are in `COMMANDS.txt`, and `protect.py --help` lists PRISMA's options (defaults in the paper: alpha = 2/255, epsilon = 8/255, mu = 1, Gaussian kernel 5 with sigma = 1.5, at most 1,000 updates, `--stop psnrhvsm --hvsm-thr 37.5`).

@@ -1,0 +1,195 @@
+{
+ "splits": {
+  "train": {
+   "identities": 293,
+   "images": 3973,
+   "minors_identities": 53,
+   "minors_images": 311,
+   "unreadable": [],
+   "non_image_files": [],
+   "hidden_files": [],
+   "files_at_split_root": []
+  },
+  "val": {
+   "identities": 293,
+   "images": 385,
+   "minors_identities": 53,
+   "minors_images": 53,
+   "unreadable": [],
+   "non_image_files": [],
+   "hidden_files": [],
+   "files_at_split_root": []
+  },
+  "test": {
+   "identities": 293,
+   "images": 1305,
+   "minors_identities": 53,
+   "minors_images": 53,
+   "unreadable": [],
+   "non_image_files": [],
+   "hidden_files": [],
+   "files_at_split_root": []
+  }
+ },
+ "minors_identities_in_list": 53,
+ "total_images": 5663,
+ "total_minors_images": 417,
+ "readable_total": 5663,
+ "identical_files": {
+  "groups": 37,
+  "across_splits": [
+   [
+    "train/Ava Marie Foley/100.jpg",
+    "test/Ava Kolker/25.jpg"
+   ],
+   [
+    "train/Choi Ji-woo/0.jpg",
+    "test/Choi Ji-woo/0.jpg"
+   ],
+   [
+    "train/Cole Sprouse/105.jpg",
+    "val/Cole Sprouse/3.jpg"
+   ],
+   [
+    "train/Elle Fanning/32.jpg",
+    "test/Dakota Fanning/34.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/1.jpg",
+    "test/Lee Dong Wook/1.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/10.jpg",
+    "test/Lee Dong Wook/4.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/15.jpg",
+    "test/Lee Dong Wook/5.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/17.jpg",
+    "test/Lee Dong Wook/6.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/22.jpg",
+    "test/Lee Dong Wook/7.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/24.jpg",
+    "val/Lee Dong Wook/0.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/27.jpg",
+    "test/Lee Dong Wook/9.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/30.jpg",
+    "test/Lee Dong Wook/8.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/34.jpg",
+    "val/Lee Dong Wook/1.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/37.jpg",
+    "test/Lee Dong Wook/0.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/5.jpg",
+    "test/Lee Dong Wook/2.jpg"
+   ],
+   [
+    "train/Lee Dong Wook/8.jpg",
+    "test/Lee Dong Wook/3.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/12.jpg",
+    "test/Nam Joo Hyuk/4.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/13.jpg",
+    "test/Nam Joo Hyuk/5.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/15.jpg",
+    "test/Nam Joo Hyuk/6.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/17.jpg",
+    "test/Nam Joo Hyuk/7.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/19.jpg",
+    "test/Nam Joo Hyuk/8.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/22.jpg",
+    "test/Nam Joo Hyuk/9.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/23.jpg",
+    "test/Nam Joo Hyuk/10.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/24.jpg",
+    "test/Nam Joo Hyuk/11.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/28.jpg",
+    "test/Nam Joo Hyuk/12.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/29.jpg",
+    "val/Nam Joo Hyuk/0.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/3.jpg",
+    "test/Nam Joo Hyuk/0.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/30.jpg",
+    "val/Nam Joo Hyuk/1.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/32.jpg",
+    "val/Nam Joo Hyuk/2.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/5.jpg",
+    "test/Nam Joo Hyuk/1.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/7.jpg",
+    "test/Nam Joo Hyuk/2.jpg"
+   ],
+   [
+    "train/Nam Joo Hyuk/9.jpg",
+    "test/Nam Joo Hyuk/3.jpg"
+   ],
+   [
+    "train/Nicole Kidman/8.jpg",
+    "test/Nicole Kidman/12.jpg"
+   ],
+   [
+    "train/Sandra Bullock/17.jpg",
+    "test/Sandra Bullock/2.jpg"
+   ],
+   [
+    "val/Dakota Fanning/80.jpg",
+    "test/Elle Fanning/21.jpg"
+   ]
+  ],
+  "within_split": [
+   [
+    "train/Ava Kolker/47.jpg",
+    "train/Ava Marie Foley/120.jpg"
+   ],
+   [
+    "train/Ava Kolker/48.jpg",
+    "train/Ava Marie Foley/121.jpg"
+   ]
+  ]
+ },
+ "identities_union": 293,
+ "answer_5662_or_5663": 5663
+}

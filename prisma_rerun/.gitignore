@@ -1,0 +1,10 @@
+*.pt
+*.pth
+*.png
+*.jpg
+*.jpeg
+*.npy
+*.npz
+*.log
+__pycache__/
+*.bak*

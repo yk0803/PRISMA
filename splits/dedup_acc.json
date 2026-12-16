@@ -1,0 +1,719 @@
+{
+ "duplicated_probes": [
+  "Ava Kolker/25",
+  "Choi Ji-woo/0",
+  "Dakota Fanning/34",
+  "Elle Fanning/21",
+  "Lee Dong Wook/0",
+  "Lee Dong Wook/1",
+  "Lee Dong Wook/2",
+  "Lee Dong Wook/3",
+  "Lee Dong Wook/4",
+  "Lee Dong Wook/5",
+  "Lee Dong Wook/6",
+  "Lee Dong Wook/7",
+  "Lee Dong Wook/8",
+  "Lee Dong Wook/9",
+  "Nam Joo Hyuk/0",
+  "Nam Joo Hyuk/1",
+  "Nam Joo Hyuk/10",
+  "Nam Joo Hyuk/11",
+  "Nam Joo Hyuk/12",
+  "Nam Joo Hyuk/2",
+  "Nam Joo Hyuk/3",
+  "Nam Joo Hyuk/4",
+  "Nam Joo Hyuk/5",
+  "Nam Joo Hyuk/6",
+  "Nam Joo Hyuk/7",
+  "Nam Joo Hyuk/8",
+  "Nam Joo Hyuk/9",
+  "Nicole Kidman/12",
+  "Sandra Bullock/2"
+ ],
+ "same_identity": [
+  "Choi Ji-woo/0",
+  "Lee Dong Wook/0",
+  "Lee Dong Wook/1",
+  "Lee Dong Wook/2",
+  "Lee Dong Wook/3",
+  "Lee Dong Wook/4",
+  "Lee Dong Wook/5",
+  "Lee Dong Wook/6",
+  "Lee Dong Wook/7",
+  "Lee Dong Wook/8",
+  "Lee Dong Wook/9",
+  "Nam Joo Hyuk/0",
+  "Nam Joo Hyuk/1",
+  "Nam Joo Hyuk/10",
+  "Nam Joo Hyuk/11",
+  "Nam Joo Hyuk/12",
+  "Nam Joo Hyuk/2",
+  "Nam Joo Hyuk/3",
+  "Nam Joo Hyuk/4",
+  "Nam Joo Hyuk/5",
+  "Nam Joo Hyuk/6",
+  "Nam Joo Hyuk/7",
+  "Nam Joo Hyuk/8",
+  "Nam Joo Hyuk/9",
+  "Nicole Kidman/12",
+  "Sandra Bullock/2"
+ ],
+ "results": {
+  "abl_a1": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/abl_a1.csv",
+   "n": 1305,
+   "acc": 12.260536398467433,
+   "saved": 12.260536398467433,
+   "n_no_dup": 1276,
+   "acc_no_dup": 12.382445141065832
+  },
+  "abl_a4": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/abl_a4.csv",
+   "n": 1305,
+   "acc": 12.720306513409962,
+   "saved": 12.720306513409962,
+   "n_no_dup": 1276,
+   "acc_no_dup": 12.774294670846395
+  },
+  "abl_e12": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/abl_e12.csv",
+   "n": 1305,
+   "acc": 12.490421455938698,
+   "saved": 12.490421455938698,
+   "n_no_dup": 1276,
+   "acc_no_dup": 12.460815047021944
+  },
+  "abl_e4": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/abl_e4.csv",
+   "n": 1305,
+   "acc": 16.39846743295019,
+   "saved": 16.39846743295019,
+   "n_no_dup": 1276,
+   "acc_no_dup": 16.300940438871475
+  },
+  "abl_noaug": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/abl_noaug.csv",
+   "n": 1305,
+   "acc": 13.333333333333334,
+   "saved": 13.333333333333334,
+   "n_no_dup": 1276,
+   "acc_no_dup": 13.16614420062696
+  },
+  "abl_nomom_fair": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/abl_nomom_fair.csv",
+   "n": 1305,
+   "acc": 8.505747126436782,
+   "saved": 8.505747126436782,
+   "n_no_dup": 1276,
+   "acc_no_dup": 8.5423197492163
+  },
+  "abl_nosmooth": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/abl_nosmooth.csv",
+   "n": 1305,
+   "acc": 9.655172413793103,
+   "saved": 9.655172413793103,
+   "n_no_dup": 1276,
+   "acc_no_dup": 9.717868338557993
+  },
+  "abl_ntic1": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/abl_ntic1.csv",
+   "n": 1305,
+   "acc": 15.095785440613026,
+   "saved": 15.095785440613026,
+   "n_no_dup": 1276,
+   "acc_no_dup": 14.968652037617554
+  },
+  "abl_ntic5": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/abl_ntic5.csv",
+   "n": 1305,
+   "acc": 14.559386973180077,
+   "saved": 14.559386973180077,
+   "n_no_dup": 1276,
+   "acc_no_dup": 14.733542319749215
+  },
+  "all_fawkes_mid_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_fawkes_mid_convnext_base.csv",
+   "n": 1305,
+   "acc": 65.3639846743295,
+   "saved": 65.3639846743295,
+   "n_no_dup": 1276,
+   "acc_no_dup": 64.81191222570533
+  },
+  "all_fawkes_mid_dinov2_vitb14": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_fawkes_mid_dinov2_vitb14.csv",
+   "n": 1305,
+   "acc": 59.157088122605366,
+   "saved": 59.157088122605366,
+   "n_no_dup": 1276,
+   "acc_no_dup": 58.46394984326019
+  },
+  "all_fawkes_mid_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_fawkes_mid_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 44.44444444444444,
+   "saved": 44.44444444444444,
+   "n_no_dup": 1276,
+   "acc_no_dup": 43.65203761755486
+  },
+  "all_fawkes_mid_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_fawkes_mid_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 35.32567049808429,
+   "saved": 35.32567049808429,
+   "n_no_dup": 1276,
+   "acc_no_dup": 34.63949843260188
+  },
+  "all_fawkes_mid_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_fawkes_mid_resnet101.csv",
+   "n": 1305,
+   "acc": 55.86206896551724,
+   "saved": 55.86206896551724,
+   "n_no_dup": 1276,
+   "acc_no_dup": 55.094043887147336
+  },
+  "all_fawkes_mid_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_fawkes_mid_vgg16.csv",
+   "n": 1305,
+   "acc": 34.78927203065134,
+   "saved": 34.78927203065134,
+   "n_no_dup": 1276,
+   "acc_no_dup": 34.01253918495298
+  },
+  "all_hvsm_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_hvsm_convnext_base.csv",
+   "n": 1305,
+   "acc": 13.026819923371647,
+   "saved": 13.026819923371647,
+   "n_no_dup": 1276,
+   "acc_no_dup": 13.087774294670846
+  },
+  "all_hvsm_dinov2_vitb14": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_hvsm_dinov2_vitb14.csv",
+   "n": 1305,
+   "acc": 41.22605363984675,
+   "saved": 41.22605363984675,
+   "n_no_dup": 1276,
+   "acc_no_dup": 40.90909090909091
+  },
+  "all_hvsm_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_hvsm_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 27.43295019157088,
+   "saved": 27.43295019157088,
+   "n_no_dup": 1276,
+   "acc_no_dup": 26.95924764890282
+  },
+  "all_hvsm_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_hvsm_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 28.735632183908045,
+   "saved": 28.735632183908045,
+   "n_no_dup": 1276,
+   "acc_no_dup": 28.369905956112852
+  },
+  "all_hvsm_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_hvsm_resnet101.csv",
+   "n": 1305,
+   "acc": 27.586206896551722,
+   "saved": 27.586206896551722,
+   "n_no_dup": 1276,
+   "acc_no_dup": 27.74294670846395
+  },
+  "all_hvsm_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_hvsm_vgg16.csv",
+   "n": 1305,
+   "acc": 20.229885057471265,
+   "saved": 20.229885057471265,
+   "n_no_dup": 1276,
+   "acc_no_dup": 19.74921630094044
+  },
+  "all_lowkey_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_lowkey_convnext_base.csv",
+   "n": 1305,
+   "acc": 75.40229885057471,
+   "saved": 75.40229885057471,
+   "n_no_dup": 1276,
+   "acc_no_dup": 75.07836990595611
+  },
+  "all_lowkey_dinov2_vitb14": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_lowkey_dinov2_vitb14.csv",
+   "n": 1305,
+   "acc": 68.04597701149426,
+   "saved": 68.04597701149426,
+   "n_no_dup": 1276,
+   "acc_no_dup": 67.55485893416927
+  },
+  "all_lowkey_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_lowkey_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 58.69731800766284,
+   "saved": 58.69731800766284,
+   "n_no_dup": 1276,
+   "acc_no_dup": 58.07210031347962
+  },
+  "all_lowkey_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_lowkey_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 50.49808429118774,
+   "saved": 50.49808429118774,
+   "n_no_dup": 1276,
+   "acc_no_dup": 49.76489028213166
+  },
+  "all_lowkey_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_lowkey_resnet101.csv",
+   "n": 1305,
+   "acc": 65.51724137931035,
+   "saved": 65.51724137931035,
+   "n_no_dup": 1276,
+   "acc_no_dup": 64.96865203761756
+  },
+  "all_lowkey_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/all_lowkey_vgg16.csv",
+   "n": 1305,
+   "acc": 37.39463601532567,
+   "saved": 37.39463601532567,
+   "n_no_dup": 1276,
+   "acc_no_dup": 36.5987460815047
+  },
+  "clean_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/clean_convnext_base.csv",
+   "n": 1305,
+   "acc": 77.93103448275862,
+   "saved": 77.93103448275862,
+   "n_no_dup": 1276,
+   "acc_no_dup": 77.66457680250784
+  },
+  "clean_dinov2_vitb14": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/clean_dinov2_vitb14.csv",
+   "n": 1305,
+   "acc": 69.19540229885058,
+   "saved": 69.19540229885058,
+   "n_no_dup": 1276,
+   "acc_no_dup": 68.73040752351098
+  },
+  "clean_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/clean_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 67.816091954023,
+   "saved": 67.816091954023,
+   "n_no_dup": 1276,
+   "acc_no_dup": 67.31974921630093
+  },
+  "clean_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/clean_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 60.53639846743295,
+   "saved": 60.53639846743295,
+   "n_no_dup": 1276,
+   "acc_no_dup": 59.874608150470216
+  },
+  "clean_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/clean_resnet101.csv",
+   "n": 1305,
+   "acc": 71.4176245210728,
+   "saved": 71.4176245210728,
+   "n_no_dup": 1276,
+   "acc_no_dup": 71.00313479623824
+  },
+  "clean_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/clean_vgg16.csv",
+   "n": 1305,
+   "acc": 38.00766283524904,
+   "saved": 38.00766283524904,
+   "n_no_dup": 1276,
+   "acc_no_dup": 36.990595611285265
+  },
+  "min_fawkes_mid_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_fawkes_mid_convnext_base.csv",
+   "n": 1305,
+   "acc": 75.93869731800767,
+   "saved": 18.867924528301888,
+   "n_no_dup": 1276,
+   "acc_no_dup": 75.6269592476489
+  },
+  "min_fawkes_mid_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_fawkes_mid_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 68.50574712643679,
+   "saved": 15.09433962264151,
+   "n_no_dup": 1276,
+   "acc_no_dup": 68.02507836990596
+  },
+  "min_fawkes_mid_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_fawkes_mid_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 60.99616858237548,
+   "saved": 13.20754716981132,
+   "n_no_dup": 1276,
+   "acc_no_dup": 60.3448275862069
+  },
+  "min_fawkes_mid_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_fawkes_mid_resnet101.csv",
+   "n": 1305,
+   "acc": 71.11111111111111,
+   "saved": 18.867924528301888,
+   "n_no_dup": 1276,
+   "acc_no_dup": 70.6896551724138
+  },
+  "min_fawkes_mid_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_fawkes_mid_vgg16.csv",
+   "n": 1305,
+   "acc": 41.53256704980843,
+   "saved": 7.547169811320755,
+   "n_no_dup": 1276,
+   "acc_no_dup": 41.06583072100314
+  },
+  "min_hvsm_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_hvsm_convnext_base.csv",
+   "n": 1305,
+   "acc": 77.16475095785441,
+   "saved": 16.9811320754717,
+   "n_no_dup": 1276,
+   "acc_no_dup": 76.88087774294671
+  },
+  "min_hvsm_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_hvsm_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 68.73563218390805,
+   "saved": 22.641509433962263,
+   "n_no_dup": 1276,
+   "acc_no_dup": 68.2601880877743
+  },
+  "min_hvsm_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_hvsm_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 60.76628352490422,
+   "saved": 24.528301886792452,
+   "n_no_dup": 1276,
+   "acc_no_dup": 60.10971786833856
+  },
+  "min_hvsm_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_hvsm_resnet101.csv",
+   "n": 1305,
+   "acc": 71.18773946360153,
+   "saved": 30.18867924528302,
+   "n_no_dup": 1276,
+   "acc_no_dup": 70.7680250783699
+  },
+  "min_hvsm_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_hvsm_vgg16.csv",
+   "n": 1305,
+   "acc": 35.24904214559387,
+   "saved": 7.547169811320755,
+   "n_no_dup": 1276,
+   "acc_no_dup": 34.56112852664577
+  },
+  "min_lowkey_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_lowkey_convnext_base.csv",
+   "n": 1305,
+   "acc": 79.08045977011494,
+   "saved": 47.16981132075472,
+   "n_no_dup": 1276,
+   "acc_no_dup": 78.84012539184953
+  },
+  "min_lowkey_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_lowkey_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 69.42528735632185,
+   "saved": 24.528301886792452,
+   "n_no_dup": 1276,
+   "acc_no_dup": 68.96551724137932
+  },
+  "min_lowkey_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_lowkey_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 58.31417624521073,
+   "saved": 24.528301886792452,
+   "n_no_dup": 1276,
+   "acc_no_dup": 57.60188087774295
+  },
+  "min_lowkey_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_lowkey_resnet101.csv",
+   "n": 1305,
+   "acc": 72.64367816091954,
+   "saved": 41.509433962264154,
+   "n_no_dup": 1276,
+   "acc_no_dup": 72.25705329153605
+  },
+  "min_lowkey_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/min_lowkey_vgg16.csv",
+   "n": 1305,
+   "acc": 36.39846743295019,
+   "saved": 16.9811320754717,
+   "n_no_dup": 1276,
+   "acc_no_dup": 35.81504702194357
+  },
+  "rbase_fawkes_mid_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rbase_fawkes_mid_convnext_base.csv",
+   "n": 1305,
+   "acc": 77.16475095785441,
+   "saved": 49.056603773584904,
+   "n_no_dup": 1276,
+   "acc_no_dup": 76.88087774294671
+  },
+  "rbase_fawkes_mid_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rbase_fawkes_mid_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 69.19540229885058,
+   "saved": 32.075471698113205,
+   "n_no_dup": 1276,
+   "acc_no_dup": 68.73040752351098
+  },
+  "rbase_fawkes_mid_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rbase_fawkes_mid_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 61.99233716475096,
+   "saved": 37.735849056603776,
+   "n_no_dup": 1276,
+   "acc_no_dup": 61.36363636363637
+  },
+  "rbase_fawkes_mid_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rbase_fawkes_mid_resnet101.csv",
+   "n": 1305,
+   "acc": 72.183908045977,
+   "saved": 45.283018867924525,
+   "n_no_dup": 1276,
+   "acc_no_dup": 71.78683385579937
+  },
+  "rbase_fawkes_mid_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rbase_fawkes_mid_vgg16.csv",
+   "n": 1305,
+   "acc": 42.1455938697318,
+   "saved": 22.641509433962263,
+   "n_no_dup": 1276,
+   "acc_no_dup": 41.692789968652036
+  },
+  "rbase_lowkey_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rbase_lowkey_convnext_base.csv",
+   "n": 1305,
+   "acc": 79.00383141762453,
+   "saved": 45.283018867924525,
+   "n_no_dup": 1276,
+   "acc_no_dup": 78.76175548589342
+  },
+  "rbase_lowkey_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rbase_lowkey_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 70.03831417624521,
+   "saved": 39.62264150943396,
+   "n_no_dup": 1276,
+   "acc_no_dup": 69.59247648902821
+  },
+  "rbase_lowkey_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rbase_lowkey_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 58.69731800766284,
+   "saved": 33.9622641509434,
+   "n_no_dup": 1276,
+   "acc_no_dup": 57.99373040752351
+  },
+  "rbase_lowkey_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rbase_lowkey_resnet101.csv",
+   "n": 1305,
+   "acc": 72.8735632183908,
+   "saved": 47.16981132075472,
+   "n_no_dup": 1276,
+   "acc_no_dup": 72.41379310344827
+  },
+  "rbase_lowkey_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rbase_lowkey_vgg16.csv",
+   "n": 1305,
+   "acc": 36.39846743295019,
+   "saved": 16.9811320754717,
+   "n_no_dup": 1276,
+   "acc_no_dup": 35.81504702194357
+  },
+  "rev_celeba_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_celeba_convnext_base.csv",
+   "n": 1305,
+   "acc": 10.344827586206897,
+   "saved": 10.344827586206897,
+   "n_no_dup": 1276,
+   "acc_no_dup": 10.423197492163009
+  },
+  "rev_celeba_dinov2_vitb14": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_celeba_dinov2_vitb14.csv",
+   "n": 1305,
+   "acc": 34.71264367816092,
+   "saved": 34.71264367816092,
+   "n_no_dup": 1276,
+   "acc_no_dup": 34.56112852664577
+  },
+  "rev_celeba_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_celeba_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 20.306513409961685,
+   "saved": 20.306513409961685,
+   "n_no_dup": 1276,
+   "acc_no_dup": 20.219435736677116
+  },
+  "rev_celeba_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_celeba_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 20.689655172413794,
+   "saved": 20.689655172413794,
+   "n_no_dup": 1276,
+   "acc_no_dup": 20.53291536050157
+  },
+  "rev_celeba_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_celeba_resnet101.csv",
+   "n": 1305,
+   "acc": 21.762452107279692,
+   "saved": 21.762452107279692,
+   "n_no_dup": 1276,
+   "acc_no_dup": 21.865203761755485
+  },
+  "rev_celeba_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_celeba_vgg16.csv",
+   "n": 1305,
+   "acc": 13.793103448275861,
+   "saved": 13.793103448275861,
+   "n_no_dup": 1276,
+   "acc_no_dup": 13.714733542319749
+  },
+  "rev_ours_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_ours_convnext_base.csv",
+   "n": 1305,
+   "acc": 94.40613026819923,
+   "saved": 94.40613026819923,
+   "n_no_dup": 1276,
+   "acc_no_dup": 94.43573667711598
+  },
+  "rev_ours_dinov2_vitb14": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_ours_dinov2_vitb14.csv",
+   "n": 1305,
+   "acc": 83.06513409961686,
+   "saved": 83.06513409961686,
+   "n_no_dup": 1276,
+   "acc_no_dup": 82.91536050156739
+  },
+  "rev_ours_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_ours_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 86.89655172413794,
+   "saved": 86.89655172413794,
+   "n_no_dup": 1276,
+   "acc_no_dup": 86.83385579937304
+  },
+  "rev_ours_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_ours_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 83.6015325670498,
+   "saved": 83.6015325670498,
+   "n_no_dup": 1276,
+   "acc_no_dup": 83.38557993730407
+  },
+  "rev_ours_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_ours_resnet101.csv",
+   "n": 1305,
+   "acc": 86.97318007662835,
+   "saved": 86.97318007662835,
+   "n_no_dup": 1276,
+   "acc_no_dup": 86.83385579937304
+  },
+  "rev_ours_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_ours_vgg16.csv",
+   "n": 1305,
+   "acc": 69.57854406130268,
+   "saved": 69.57854406130268,
+   "n_no_dup": 1276,
+   "acc_no_dup": 69.12225705329153
+  },
+  "rev_own_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_own_convnext_base.csv",
+   "n": 1305,
+   "acc": 2.0689655172413794,
+   "saved": 2.0689655172413794,
+   "n_no_dup": 1276,
+   "acc_no_dup": 2.115987460815047
+  },
+  "rev_own_dinov2_vitb14": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_own_dinov2_vitb14.csv",
+   "n": 1305,
+   "acc": 55.40229885057471,
+   "saved": 55.40229885057471,
+   "n_no_dup": 1276,
+   "acc_no_dup": 54.78056426332289
+  },
+  "rev_own_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_own_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 40.45977011494253,
+   "saved": 40.45977011494253,
+   "n_no_dup": 1276,
+   "acc_no_dup": 40.125391849529784
+  },
+  "rev_own_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_own_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 39.923371647509576,
+   "saved": 39.923371647509576,
+   "n_no_dup": 1276,
+   "acc_no_dup": 39.18495297805643
+  },
+  "rev_own_resnet101": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_own_resnet101.csv",
+   "n": 1305,
+   "acc": 43.14176245210728,
+   "saved": 43.14176245210728,
+   "n_no_dup": 1276,
+   "acc_no_dup": 42.86833855799373
+  },
+  "rev_own_vgg16": {
+   "file": "/home/younas/PRISMA/runs/settle/preds/rev_own_vgg16.csv",
+   "n": 1305,
+   "acc": 36.70498084291188,
+   "saved": 36.70498084291188,
+   "n_no_dup": 1276,
+   "acc_no_dup": 36.5987460815047
+  },
+  "NEW all_lowkey_convnext_base": {
+   "file": "/home/younas/PRISMA/runs/final/lowkey_final/preds/all_lowkey_convnext_base.csv",
+   "n": 1305,
+   "acc": 75.32567049808429,
+   "saved": 75.32567049808429,
+   "n_no_dup": 1276,
+   "acc_no_dup": 75.0
+  },
+  "NEW all_lowkey_dinov2_vitb14": {
+   "file": "/home/younas/PRISMA/runs/final/lowkey_final/preds/all_lowkey_dinov2_vitb14.csv",
+   "n": 1305,
+   "acc": 67.89272030651341,
+   "saved": 67.89272030651341,
+   "n_no_dup": 1276,
+   "acc_no_dup": 67.39811912225706
+  },
+  "NEW all_lowkey_efficientnet_b0": {
+   "file": "/home/younas/PRISMA/runs/final/lowkey_final/preds/all_lowkey_efficientnet_b0.csv",
+   "n": 1305,
+   "acc": 58.9272030651341,
+   "saved": 58.9272030651341,
+   "n_no_dup": 1276,
+   "acc_no_dup": 58.38557993730407
+  },
+  "NEW all_lowkey_mobilenet_v3_large": {
+   "file": "/home/younas/PRISMA/runs/final/lowkey_final/preds/all_lowkey_mobilenet_v3_large.csv",
+   "n": 1305,
+   "acc": 51.417624521072796,
+   "saved": 51.417624521072796,
+   "n_no_dup": 1276,
+   "acc_no_dup": 50.626959247648905
+  },
+  "NEW all_lowkey_resnet101": {
+   "file": "/home/younas/PRISMA/runs/final/lowkey_final/preds/all_lowkey_resnet101.csv",
+   "n": 1305,
+   "acc": 63.83141762452107,
+   "saved": 63.83141762452107,
+   "n_no_dup": 1276,
+   "acc_no_dup": 63.244514106583075
+  },
+  "NEW all_lowkey_vgg16": {
+   "file": "/home/younas/PRISMA/runs/final/lowkey_final/preds/all_lowkey_vgg16.csv",
+   "n": 1305,
+   "acc": 42.1455938697318,
+   "saved": 42.1455938697318,
+   "n_no_dup": 1276,
+   "acc_no_dup": 41.14420062695925
+  }
+ }
+}
